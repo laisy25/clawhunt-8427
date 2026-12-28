@@ -164,7 +164,7 @@ def matrix(data, as_of: str, window: int, site: str = "all", species: str = "all
 
 def all_species_totals(data, as_of: str, window: int):
     out = []
-    for row in matrix(data, as_of, window):
+    for row in matrix(data, as_of, window)["rows"]:
         values = [v for v in row["values"] if v is not None]
         out.append(
             {

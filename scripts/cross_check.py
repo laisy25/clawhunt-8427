@@ -30,7 +30,7 @@ def main() -> None:
     if not targets:
         raise SystemExit('usage: cross_check.py "label=path" [...]')
     ours = hashes(ROOT)
-    lines = [f"TIDELINE file-level SHA-256 cross-check", f"this package files: {len(ours)}", ""]
+    lines = [f"TIDELINE file-level SHA-256 cross-check", f"this package unique content hashes: {len(ours)}", ""]
     for target in targets:
         if "=" not in target:
             raise SystemExit(f"bad target: {target}")
