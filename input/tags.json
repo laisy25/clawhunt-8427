@@ -1,0 +1,34 @@
+[
+  {
+    "id": "migration",
+    "name": "迁徙季"
+  },
+  {
+    "id": "intertidal",
+    "name": "潮间带"
+  },
+  {
+    "id": "spoonbill",
+    "name": "勺嘴鹬"
+  },
+  {
+    "id": "blackface",
+    "name": "黑脸琵鹭"
+  },
+  {
+    "id": "restoration",
+    "name": "湿地修复"
+  },
+  {
+    "id": "volunteer",
+    "name": "志愿者"
+  },
+  {
+    "id": "method",
+    "name": "观测方法"
+  },
+  {
+    "id": "climate",
+    "name": "气候"
+  }
+]

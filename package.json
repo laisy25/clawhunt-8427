@@ -1,0 +1,13 @@
+{
+  "name": "tideline-migration-news-portal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reference implementation for ClawHunt Visual Coding Task #00148: a synthetic migratory-bird news portal.",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

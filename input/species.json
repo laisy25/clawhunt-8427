@@ -1,0 +1,58 @@
+[
+  {
+    "id": "SP01",
+    "name": "勺嘴鹬",
+    "english": "Spoon-billed Sandpiper",
+    "group": "鸻鹬类",
+    "note": "嘴端呈勺状，主要在泥滩表层取食。"
+  },
+  {
+    "id": "SP02",
+    "name": "黑脸琵鹭",
+    "english": "Black-faced Spoonbill",
+    "group": "鹭类",
+    "note": "嘴扁平如琵琶，眼周为黑色裸皮。"
+  },
+  {
+    "id": "SP03",
+    "name": "东方白鹳",
+    "english": "Oriental Stork",
+    "group": "鹳类",
+    "note": "体型高大，常见于浅水和苇塘边缘。"
+  },
+  {
+    "id": "SP04",
+    "name": "小天鹅",
+    "english": "Tundra Swan",
+    "group": "雁鸭类",
+    "note": "颈长，在浅水中取食。"
+  },
+  {
+    "id": "SP05",
+    "name": "白琵鹭",
+    "english": "Eurasian Spoonbill",
+    "group": "鹭类",
+    "note": "嘴扁平，常在浅水中左右扫动。"
+  },
+  {
+    "id": "SP06",
+    "name": "黑腹滨鹬",
+    "english": "Dunlin",
+    "group": "鸻鹬类",
+    "note": "数量多，退潮后沿水线集群。"
+  },
+  {
+    "id": "SP07",
+    "name": "环颈鸻",
+    "english": "Ringed Plover",
+    "group": "鸻鹬类",
+    "note": "小型鸻类，常在裸露泥面快速走动。"
+  },
+  {
+    "id": "SP08",
+    "name": "红嘴鸥",
+    "english": "Black-headed Gull",
+    "group": "鸥类",
+    "note": "常聚集于堤外水面和浅滩。"
+  }
+]

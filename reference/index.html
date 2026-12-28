@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="潮线 TIDELINE：虚构的栖湾市东汀滨海湿地迁徙季新闻资讯门户（合成演示数据，非真实观测）。">
+  <meta name="theme-color" content="#143B36">
+  <title>潮线 TIDELINE · 东汀湿地迁徙季新闻资讯门户</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23143B36'/%3E%3Cpath d='M7 42c13-10 23 6 50-12' fill='none' stroke='%23D8CEB8' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='45' cy='19' r='9' fill='%23B44930'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="wrap utility-inner">
+        <span class="synthetic-badge">虚构数据 · 非真实观测</span>
+        <span class="utility-date">2026 年 10 月 24 日 · 迁徙季第 30 日</span>
+        <span class="utility-place">栖湾市 · 东汀滨海湿地</span>
+      </div>
+    </div>
+
+    <div class="wrap masthead">
+      <div class="brand-block">
+        <p class="brand-kicker">东汀滨海湿地 · 迁徙季新闻资讯门户</p>
+        <a class="brand" href="#/" aria-label="潮线 TIDELINE 首页">
+          <span class="brand-cn">潮线</span>
+          <span class="brand-en">TIDELINE</span>
+        </a>
+      </div>
+      <p class="brand-note">记录潮水、鸟群<br>与岸上的人</p>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle-mark" aria-hidden="true"></span>
+        <span>菜单</span>
+      </button>
+    </div>
+
+    <nav class="wrap primary-nav" id="primary-nav" aria-label="主栏目">
+      <button class="nav-link" type="button" data-nav-section="all">首页</button>
+      <button class="nav-link" type="button" data-nav-section="要闻">要闻</button>
+      <button class="nav-link" type="button" data-nav-section="保护">保护</button>
+      <button class="nav-link" type="button" data-nav-section="观测">观测</button>
+      <button class="nav-link" type="button" data-nav-section="社区">社区</button>
+      <button class="nav-link" type="button" data-nav-section="科普">科普</button>
+      <button class="nav-link nav-saved" type="button" data-nav-saved="true">收藏 <span id="saved-count" class="nav-count">0</span></button>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="home-view">
+      <section class="wrap hero" aria-labelledby="lead-title">
+        <article class="lead-story" id="lead-story"></article>
+        <aside class="hero-aside" aria-label="最新快报与数据摘要">
+          <div class="flash-block">
+            <div class="aside-heading">
+              <p class="eyebrow">LIVE / 快报</p>
+              <h2>迁徙快报</h2>
+            </div>
+            <div class="flash-list" id="flash-list"></div>
+          </div>
+          <div class="snapshot" id="snapshot" aria-live="polite"></div>
+        </aside>
+      </section>
+
+      <section class="data-desk" id="data-desk" aria-labelledby="data-title">
+        <div class="wrap">
+          <div class="data-head">
+            <div>
+              <p class="eyebrow eyebrow-light">FIELD NOTES / 数据台</p>
+              <h2 class="data-title" id="data-title">迁徙数据台</h2>
+            </div>
+            <p class="data-intro">把六条样线的早晚计数放回日期的刻度上。数字会变，口径不变。</p>
+          </div>
+
+          <div class="data-controls" aria-label="数据筛选">
+            <label class="field">
+              <span>截至日期</span>
+              <select id="asof-select"></select>
+            </label>
+            <div class="field field-window">
+              <span id="window-label">时间窗</span>
+              <div class="window-group" role="group" aria-labelledby="window-label">
+                <button type="button" class="window-button" data-window="7">近7日</button>
+                <button type="button" class="window-button" data-window="14">近14日</button>
+                <button type="button" class="window-button" data-window="30">近30日</button>
+              </div>
+            </div>
+            <label class="field">
+              <span>观测点</span>
+              <select id="site-select"></select>
+            </label>
+            <label class="field">
+              <span>物种</span>
+              <select id="species-select"></select>
+            </label>
+            <div class="field data-actions">
+              <button type="button" class="data-button" id="table-toggle" aria-expanded="false" aria-controls="data-table-wrap">查看数据表</button>
+              <button type="button" class="data-button data-button-accent" id="csv-button">导出当前窗口 CSV</button>
+            </div>
+          </div>
+
+          <p class="data-caption" id="data-caption"></p>
+
+          <div class="kpi-grid" id="kpi-grid" aria-live="polite">
+            <article class="kpi" id="kpi-total-card">
+              <p class="kpi-label">窗口记录鸟次</p>
+              <p class="kpi-value" id="kpi-total">—</p>
+              <p class="kpi-note">逐日合计之和</p>
+            </article>
+            <article class="kpi" id="kpi-peak-card">
+              <p class="kpi-label">峰值日</p>
+              <p class="kpi-value" id="kpi-peak">—</p>
+              <p class="kpi-note">并列取最早一日</p>
+            </article>
+            <article class="kpi" id="kpi-delta-card">
+              <p class="kpi-label">较前等长窗口</p>
+              <p class="kpi-value" id="kpi-delta">—</p>
+              <p class="kpi-note" id="kpi-delta-note">无前窗时为 —</p>
+            </article>
+            <article class="kpi" id="kpi-valid-card">
+              <p class="kpi-label">窗口有效日</p>
+              <p class="kpi-value" id="kpi-valid">—</p>
+              <p class="kpi-note">有任一有效记录即计入</p>
+            </article>
+          </div>
+
+          <article class="chart-card" aria-labelledby="chart-title">
+            <div class="chart-head">
+              <div>
+                <p class="eyebrow eyebrow-light">DAILY RECORDS</p>
+                <h3 id="chart-title">逐日记录鸟次</h3>
+              </div>
+              <p class="chart-note" id="chart-note"></p>
+            </div>
+            <div class="chart-stage" id="chart-stage">
+              <svg id="chart-svg" class="chart-svg" viewBox="0 0 1000 250" preserveAspectRatio="none" role="group" aria-label="逐日记录鸟次柱状图"></svg>
+              <div class="chart-labels" id="chart-labels" aria-hidden="true"></div>
+              <p class="chart-empty" id="chart-empty" hidden>当前筛选在窗口内没有有效记录。</p>
+            </div>
+            <p class="chart-legacy" id="chart-legacy">同站点、同物种、同日取早晚最大值，再跨站点与物种求和；空白为缺测，0 为记录为零。</p>
+          </article>
+
+          <article class="heat-card" aria-labelledby="heat-title">
+            <div class="heat-head">
+              <div>
+                <p class="eyebrow">SPECIES × DATE</p>
+                <h3 id="heat-title">物种 × 日期矩阵</h3>
+              </div>
+              <div class="heat-legend" aria-label="矩阵图例">
+                <span><i class="legend-swatch legend-zero"></i>0</span>
+                <span><i class="legend-swatch legend-low"></i>低</span>
+                <span><i class="legend-swatch legend-high"></i>高</span>
+                <span><i class="legend-swatch legend-missing"></i>缺测</span>
+              </div>
+            </div>
+            <p class="heat-caption" id="heat-caption"></p>
+            <div class="heat-scroll">
+              <div class="heat-grid" id="heat-grid" role="group" aria-label="物种与日期的记录鸟次矩阵"></div>
+            </div>
+            <details class="heat-details">
+              <summary>展开矩阵数据表</summary>
+              <div id="heat-table-wrap"></div>
+            </details>
+          </article>
+
+          <div class="data-table-wrap" id="data-table-wrap" hidden>
+            <div class="data-table-head">
+              <h3>窗口逐日数据表</h3>
+              <p id="data-table-note"></p>
+            </div>
+            <div id="data-table"></div>
+          </div>
+
+          <details class="method-details">
+            <summary>口径与限制</summary>
+            <div class="method-grid">
+              <p><strong>同点同日不叠加：</strong>同一站点、物种、日期分别记录上午与下午，取两者中较高的有效值，避免把同一批鸟相加。</p>
+              <p><strong>跨站点再求和：</strong>全站合计为各站点最大值之和；全物种视图再跨物种求和。它是“记录鸟次”，不是独立个体数，也不能识别跨站点重复。</p>
+              <p><strong>空白与零：</strong>空白表示未记录（缺测），0 表示已完成记录且数量为零。窗口内的缺测日不按 0 计入。</p>
+              <p><strong>比较窗口：</strong>较前窗使用紧邻的等长完整窗口；前窗不足或前窗合计为 0 时显示“—”。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="wrap library" id="library" aria-labelledby="library-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">THE EDIT / 报道库</p>
+            <h2 id="library-title">全部报道</h2>
+          </div>
+          <p class="section-count" id="result-count" aria-live="polite">共 24 篇</p>
+        </div>
+
+        <div class="filters" aria-label="报道筛选">
+          <div class="search-row">
+            <label class="search-field">
+              <span class="search-label">搜索报道</span>
+              <input id="search-input" type="search" placeholder="标题、导语、正文或标签" autocomplete="off">
+            </label>
+            <label class="sort-field">
+              <span>排序</span>
+              <select id="sort-select">
+                <option value="newest">最新优先</option>
+                <option value="oldest">最早优先</option>
+              </select>
+            </label>
+            <button class="filter-button" id="saved-filter" type="button" aria-pressed="false">只看收藏 <span id="saved-filter-count">0</span></button>
+            <button class="filter-button filter-button-quiet" id="reset-filters" type="button">清除筛选</button>
+          </div>
+          <div class="chip-row" id="section-filters" role="group" aria-label="栏目筛选"></div>
+          <div class="chip-row tag-row" id="tag-filters" role="group" aria-label="标签筛选"></div>
+        </div>
+
+        <div class="story-grid" id="story-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="eyebrow">NO STORIES</p>
+          <h3>没有符合条件的报道</h3>
+          <p>换一个栏目、标签或搜索词；也可以清除全部筛选回到 24 篇报道。</p>
+          <button class="filter-button" id="empty-reset" type="button">清除筛选</button>
+        </div>
+      </section>
+    </div>
+
+    <section class="article-view" id="article-view" hidden aria-label="报道正文"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">潮线 <span>TIDELINE</span></p>
+        <p class="footer-copy">东汀滨海湿地迁徙季新闻资讯门户。题面、数据、文章、图形与参考实现均为原创合成；AI 参与制作，不是真实委托，也没有真实观测。</p>
+      </div>
+      <div class="footer-notes">
+        <p>虚构数据 · 非真实观测；不可作为生态、天气或出行决策依据。</p>
+        <p>代码 MIT；文本、数据、图形与截图 CC BY 4.0。</p>
+        <p><a href="../README.md">README</a> · <a href="../SOURCES.md">来源与授权</a> · <a href="../rubric.md">验收 rubric</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">本页面需要 JavaScript 才能读取本地的合成数据并渲染报道与数据台。</p>
+  </noscript>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

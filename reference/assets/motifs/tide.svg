@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img">
+  <rect width="320" height="200" fill="#E8DEC7"/>
+  <circle cx="262" cy="48" r="30" fill="#B44930" opacity=".94"/>
+  <g fill="none" stroke="#C39A4D" stroke-width="1.1" opacity=".55">
+    <path d="M0 151 C54 132 92 151 147 143 S241 127 320 149"/>
+    <path d="M0 168 C70 150 98 166 160 157 S262 144 320 166"/>
+    <path d="M0 186 C63 171 117 184 178 174 S270 166 320 184"/>
+  </g>
+
+  <g fill="none" stroke="#173B36" stroke-width="1.6" opacity=".78">
+    <path d="M24 116 C75 78 119 108 162 92 C202 77 230 51 292 75"/>
+    <path d="M18 132 C79 96 121 125 168 107 C210 91 243 73 302 93"/>
+    <path d="M22 149 C79 114 133 143 181 124 C223 107 258 97 304 111"/>
+    <path d="M48 161 C94 137 144 160 193 143 C235 128 266 124 294 132"/>
+  </g>
+  <g fill="#B44930">
+    <circle cx="78" cy="103" r="5"/>
+    <circle cx="191" cy="84" r="4.5"/>
+    <circle cx="254" cy="111" r="3.8"/>
+  </g>
+  <text x="26" y="32" font-family="Georgia, serif" font-size="11" fill="#173B36" opacity=".7">TIDELINE / 06 SITES</text>
+</svg>
