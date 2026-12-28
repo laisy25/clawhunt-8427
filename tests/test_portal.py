@@ -147,6 +147,32 @@ def test_v2_no_overflow_768(page, server):
 def test_v3_no_overflow_390(mobile, server):
     mobile.goto(server, wait_until="networkidle")
     assert mobile.evaluate("document.documentElement.scrollWidth - window.innerWidth") <= 1
+    assert mobile.evaluate("document.body.scrollWidth - window.innerWidth") <= 1
+    mobile.locator(".heat-details summary").click()
+    mobile.wait_for_selector("#heat-table-wrap table")
+    table_info = mobile.evaluate(
+        """() => {
+          const wrap = document.querySelector('#heat-table-wrap');
+          const table = wrap.querySelector('table');
+          const style = getComputedStyle(wrap);
+          return {
+            overflowX: style.overflowX,
+            clientWidth: wrap.clientWidth,
+            scrollWidth: wrap.scrollWidth,
+            tableWidth: table.getBoundingClientRect().width,
+            pageOverflow: document.documentElement.scrollWidth - window.innerWidth,
+            bodyOverflow: document.body.scrollWidth - window.innerWidth
+          };
+        }"""
+    )
+    assert table_info["overflowX"] in {"auto", "scroll"}, table_info
+    assert table_info["scrollWidth"] > table_info["clientWidth"], table_info
+    assert table_info["tableWidth"] > table_info["clientWidth"], table_info
+    assert table_info["pageOverflow"] <= 1 and table_info["bodyOverflow"] <= 1, table_info
+    scrolled = mobile.evaluate(
+        "() => { const wrap = document.querySelector('#heat-table-wrap'); wrap.scrollLeft = wrap.scrollWidth; return wrap.scrollLeft; }"
+    )
+    assert scrolled > 0
 
 
 def test_v4_contrast(page, server):
@@ -287,7 +313,7 @@ def test_f3_tag_filter(page, server):
 def test_f4_search_fields_and_empty(page, server):
     page.goto(server, wait_until="networkidle")
     page.locator("#search-input").fill("勺嘴鹬")
-    wait_cards(page, 3)
+    wait_cards(page, 4)
     page.locator("#search-input").fill("潮水退到第二道刻度")
     wait_cards(page, 1)
     assert page.locator('#story-grid .story-card[data-article-id="A01"]').count() == 1
@@ -350,6 +376,14 @@ def test_f8_article_route_content(page, server):
     assert page.locator(".related .story-card").count() == 3
     assert page.locator(".article-tags .chip").count() == 3
     assert "观测编辑" in page.locator(".article-head").inner_text()
+    body_text = page.locator(".article-body").inner_text()
+    assert "十月五日" in body_text and "两格" in body_text and "缺测" in body_text
+    observed = [
+        row
+        for row in DATA["rows"]
+        if row["date"] == "2026-10-05" and row["site"] == "ST04" and row["species"] == "SP01"
+    ]
+    assert len(observed) == 2 and all(row["count"] is None for row in observed)
 
 
 def test_f9_invalid_article_route(page, server):

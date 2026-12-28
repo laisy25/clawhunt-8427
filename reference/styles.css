@@ -953,6 +953,17 @@ button:disabled {
   padding-top: 11px;
 }
 
+.heat-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding-bottom: 3px;
+}
+
+.heat-table-wrap:focus-visible {
+  outline-offset: 3px;
+}
+
 .heat-details summary,
 .method-details summary {
   color: var(--muted);

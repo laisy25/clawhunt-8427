@@ -26,7 +26,6 @@
 要求 Node.js 22 或更新版本。**不需要 `npm install`**，项目没有运行时或开发时 npm 依赖。
 
 ```sh
-cd project
 npm start
 ```
 

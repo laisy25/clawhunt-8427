@@ -82,7 +82,6 @@
 ## 复现数据
 
 ```sh
-cd project
 python input/generate.py
 ```
 
