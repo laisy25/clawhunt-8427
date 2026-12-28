@@ -1,0 +1,17 @@
+TIDELINE clean-run check
+time: 2026-12-28T22:48:45
+node: v24.14.0
+npm: 11.9.0
+copy: package.json, server.mjs, reference/ only (no input/, tests/, node_modules)
+install: none
+start: npm start (PORT=53091)
+page: http://127.0.0.1:53091/reference/
+title: 潮线 TIDELINE · 东汀湿地迁徙季新闻资讯门户
+cards: 24
+default_kpi: 61,563
+default_peak: 10/21
+console_errors: 0
+external_requests: 0
+bad_responses: 0
+result: PASS
+node_modules_present_in_copy: false

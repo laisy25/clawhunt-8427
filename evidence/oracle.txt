@@ -1,0 +1,272 @@
+{
+  "asOf": "2026-10-24",
+  "window": 14,
+  "site": "all",
+  "species": "all",
+  "dates": [
+    "2026-10-11",
+    "2026-10-12",
+    "2026-10-13",
+    "2026-10-14",
+    "2026-10-15",
+    "2026-10-16",
+    "2026-10-17",
+    "2026-10-18",
+    "2026-10-19",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-23",
+    "2026-10-24"
+  ],
+  "rows": [
+    {
+      "date": "2026-10-11",
+      "total": 3044,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-12",
+      "total": 3110,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-13",
+      "total": 3276,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-14",
+      "total": 3626,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-15",
+      "total": 3896,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-16",
+      "total": 4303,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-17",
+      "total": 4509,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-18",
+      "total": 4752,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-19",
+      "total": 5121,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-20",
+      "total": 5386,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-21",
+      "total": 5388,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-22",
+      "total": 5147,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-23",
+      "total": 5381,
+      "valid_sites": 6,
+      "status": "complete"
+    },
+    {
+      "date": "2026-10-24",
+      "total": 4624,
+      "valid_sites": 6,
+      "status": "complete"
+    }
+  ],
+  "total": 61563,
+  "validDays": 14,
+  "peak": {
+    "date": "2026-10-21",
+    "total": 5388
+  },
+  "previousDates": [
+    "2026-09-27",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30",
+    "2026-10-01",
+    "2026-10-02",
+    "2026-10-03",
+    "2026-10-04",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-07",
+    "2026-10-08",
+    "2026-10-09",
+    "2026-10-10"
+  ],
+  "previousTotal": 24878,
+  "delta": 1.474596028619664
+}
+
+All-species totals for the window:
+[
+  {
+    "species": "SP01",
+    "total": 509,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP02",
+    "total": 858,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP03",
+    "total": 571,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP04",
+    "total": 1646,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP05",
+    "total": 1852,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP06",
+    "total": 17358,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP07",
+    "total": 11219,
+    "total_days": 14,
+    "valid_days": 14
+  },
+  {
+    "species": "SP08",
+    "total": 27550,
+    "total_days": 14,
+    "valid_days": 14
+  }
+]
+
+Overall daily rows:
+[
+  {
+    "date": "2026-10-11",
+    "total": 3044,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-12",
+    "total": 3110,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-13",
+    "total": 3276,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-14",
+    "total": 3626,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-15",
+    "total": 3896,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-16",
+    "total": 4303,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-17",
+    "total": 4509,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-18",
+    "total": 4752,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-19",
+    "total": 5121,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-20",
+    "total": 5386,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-21",
+    "total": 5388,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-22",
+    "total": 5147,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-23",
+    "total": 5381,
+    "valid_sites": 6,
+    "status": "complete"
+  },
+  {
+    "date": "2026-10-24",
+    "total": 4624,
+    "valid_sites": 6,
+    "status": "complete"
+  }
+]

@@ -1,0 +1,13 @@
+TIDELINE test run
+code commit: 281c6224a79affe7670594b21513603fea97290f
+checkout: LF-normalized working tree of code commit; evidence logs are separate
+command: python -m pytest -q
+node: v24.14.0
+npm: 11.9.0
+python: Python 3.14.0
+pytest: pytest 9.2.0
+playwright: 1.62.0
+chromium: 151.0.7922.34
+result:
+.........................................                                [100%]
+41 passed in 40.08s

@@ -1,0 +1,7 @@
+TIDELINE file-level SHA-256 cross-check
+this package unique content hashes: 56
+
+10718: 27 files; identical content files: 0
+9836: 70 files; identical content files: 0
+
+Files are compared by SHA-256 of raw bytes; differing paths and text are not matched.
